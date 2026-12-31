@@ -4,6 +4,7 @@ const DEFAULT_BUSINESS = {
   tel: '03-8736 8123',
   handPhone: '019-228 0492',
   gstRegNo: '000957243392',
+  bankAccount: 'PUBLIC BANK A/C: 3083630427 (KJG REPAIRS SERVICE)',
   specialtyEn: 'Specialist in Car Air-Cond., Car Wiring, Checking, Alternater, Starter & Engine.',
 }
 
@@ -11,6 +12,7 @@ const cell = (extra = {}) => ({
   border: '1px solid #bbb',
   padding: '3px 5px',
   verticalAlign: 'top',
+  fontSize: '11px',
   ...extra,
 })
 
@@ -77,6 +79,11 @@ export default function InvoiceTemplate({ invoice, business }) {
         {biz.gstRegNo && (
           <div style={{ fontSize: '11px', fontWeight: '700', marginBottom: '2px' }}>
             GST Reg. No.: {biz.gstRegNo}
+          </div>
+        )}
+        {biz.bankAccount && (
+          <div style={{ fontSize: '11px', fontWeight: '700', marginBottom: '2px' }}>
+            {biz.bankAccount}
           </div>
         )}
         {biz.specialtyEn && (

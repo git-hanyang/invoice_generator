@@ -13,6 +13,7 @@ public class BusinessDto {
     private String handPhone;
     private String handPhone2;
     private String gstRegNo;
+    private String bankAccount;
     private String specialtyEn;
     private String specialtyZh;
 }

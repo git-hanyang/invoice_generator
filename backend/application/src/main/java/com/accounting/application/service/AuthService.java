@@ -78,6 +78,7 @@ public class AuthService {
         dto.setHandPhone(b.getHandPhone());
         dto.setHandPhone2(b.getHandPhone2());
         dto.setGstRegNo(b.getGstRegNo());
+        dto.setBankAccount(b.getBankAccount());
         dto.setSpecialtyEn(b.getSpecialtyEn());
         dto.setSpecialtyZh(b.getSpecialtyZh());
         return dto;
