@@ -4,7 +4,7 @@ import api from '../api/axios'
 
 const emptyForm = {
   code: '', name: '', nameSecondary: '', address: '',
-  tel: '', handPhone: '', handPhone2: '', gstRegNo: '',
+  tel: '', handPhone: '', handPhone2: '', gstRegNo: '', bankAccount: '',
   specialtyEn: '', specialtyZh: '',
 }
 
@@ -133,6 +133,7 @@ export default function BusinessSetup() {
                 {field('Short Code', 'code', { placeholder: 'e.g. KRS (auto-generated if blank)' })}
                 {field('GST Reg. No.', 'gstRegNo', { placeholder: '000000000000' })}
               </div>
+              {field('Bank Details (printed as typed)', 'bankAccount', { placeholder: 'e.g. PUBLIC BANK A/C: 3083630427 (KJG REPAIRS SERVICE)' })}
               <div className="grid grid-cols-2 gap-4">
                 {field('Specialty (English)', 'specialtyEn', { placeholder: 'e.g. Car Air-Cond., Wiring...' })}
                 {field('Specialty (Chinese)', 'specialtyZh', { placeholder: '專修汽車電器...' })}

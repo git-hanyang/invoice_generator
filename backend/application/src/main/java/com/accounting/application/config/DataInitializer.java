@@ -32,6 +32,7 @@ public class DataInitializer implements ApplicationRunner {
         krs.setHandPhone("019-228 0492");
         krs.setHandPhone2("013-620 1168");
         krs.setGstRegNo("000957243392");
+        krs.setBankAccount("PUBLIC BANK A/C: 3083630427 (KJG REPAIRS SERVICE)");
         krs.setSpecialtyEn("Specialist in Car Air-Cond., Car Wiring, Checking, Alternater, Starter & Engine.");
         krs.setSpecialtyZh("專修理汽車電器,冷氣,引擎與貴進口各國本地電池");
         final Business savedKrs = businessRepository.save(krs);

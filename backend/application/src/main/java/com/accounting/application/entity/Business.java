@@ -38,6 +38,9 @@ public class Business {
     @Column(name = "gst_reg_no", length = 50)
     private String gstRegNo;
 
+    @Column(name = "bank_account", length = 200)
+    private String bankAccount;
+
     @Column(name = "specialty_en", columnDefinition = "TEXT")
     private String specialtyEn;
 

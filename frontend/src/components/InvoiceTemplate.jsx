@@ -4,6 +4,7 @@ const DEFAULT_BUSINESS = {
   tel: '03-8736 8123',
   handPhone: '019-228 0492',
   gstRegNo: '000957243392',
+  bankAccount: 'PUBLIC BANK A/C: 3083630427 (KJG REPAIRS SERVICE)',
   specialtyEn: 'Specialist in Car Air-Cond., Car Wiring, Checking, Alternater, Starter & Engine.',
 }
 
@@ -11,6 +12,7 @@ const cell = (extra = {}) => ({
   border: '1px solid #bbb',
   padding: '3px 5px',
   verticalAlign: 'top',
+  fontSize: '11px',
   ...extra,
 })
 
@@ -29,6 +31,7 @@ export default function InvoiceTemplate({ invoice, business }) {
     invoiceDate = '',
     carPlate = '',
     vehicleModel = '',
+    companyName = '',
     phone = '',
     remark = '',
     items = [],
@@ -78,6 +81,11 @@ export default function InvoiceTemplate({ invoice, business }) {
             GST Reg. No.: {biz.gstRegNo}
           </div>
         )}
+        {biz.bankAccount && (
+          <div style={{ fontSize: '11px', fontWeight: '700', marginBottom: '2px' }}>
+            {biz.bankAccount}
+          </div>
+        )}
         {biz.specialtyEn && (
           <div style={{ borderTop: '1px solid #aaa', marginTop: '5px', paddingTop: '4px' }}>
             <div style={{ fontSize: '10px', fontStyle: 'italic', color: '#444' }}>{biz.specialtyEn}</div>
@@ -114,6 +122,12 @@ export default function InvoiceTemplate({ invoice, business }) {
             <div style={{ marginBottom: '3px' }}>
               <span style={{ fontWeight: '700' }}>Vehicle Model:&nbsp;</span>
               <span>{vehicleModel}</span>
+            </div>
+          )}
+          {companyName && (
+            <div style={{ marginBottom: '3px' }}>
+              <span style={{ fontWeight: '700' }}>Company:&nbsp;</span>
+              <span>{companyName}</span>
             </div>
           )}
           <div>

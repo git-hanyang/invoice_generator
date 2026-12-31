@@ -47,6 +47,7 @@ public class BusinessController {
         b.setHandPhone(request.getHandPhone());
         b.setHandPhone2(request.getHandPhone2());
         b.setGstRegNo(request.getGstRegNo());
+        b.setBankAccount(request.getBankAccount());
         b.setSpecialtyEn(request.getSpecialtyEn());
         b.setSpecialtyZh(request.getSpecialtyZh());
         Business saved = businessRepository.save(b);
@@ -73,6 +74,7 @@ public class BusinessController {
         dto.setHandPhone(b.getHandPhone());
         dto.setHandPhone2(b.getHandPhone2());
         dto.setGstRegNo(b.getGstRegNo());
+        dto.setBankAccount(b.getBankAccount());
         dto.setSpecialtyEn(b.getSpecialtyEn());
         dto.setSpecialtyZh(b.getSpecialtyZh());
         return dto;
